@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records processed,24 records processed,PASS,test1_normal_input.png
+T02,Missing or empty input,Empty CSV error,Empty CSV error,PASS,test2_empty_input.png
+T03,Constraint violation,INVALID state,INVALID state,PASS,test3_constraint_violation.png
