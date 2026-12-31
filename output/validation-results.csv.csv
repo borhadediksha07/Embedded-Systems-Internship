@@ -1,4 +1,0 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Accept valid record,Accepted,PASS,python_validation_output.png
-T02,Missing or empty input,Reject missing value,Rejected - Missing value,PASS,python_validation_output.png
-T03,Constraint violation,Negative sensor value,Rejected - negative value,PASS,python_validation_output.png
