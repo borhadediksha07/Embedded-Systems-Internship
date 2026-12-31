@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid input - PASS,Valid input - PASS,PASS,SAMPLE-0001: value 42 <= threshold 60
+T02,Missing or empty input,Missing sensor detected,Missing sensor detected,PASS,SYNTHETIC-001: sensor field is empty
+T03,Constraint violation,Out-of-range value detected,Out-of-range value detected,PASS,SAMPLE-0003: value 71 > threshold 56
